@@ -38,7 +38,7 @@ Type `dir` to see the exact file names if it says a file can't be found.
 ## First launch
 
 - You'll see a **SILENT ZONE — LOADING** screen while shaders compile. The first launch takes the longest; later launches are faster.
-- Needs ~**10 GB** free disk space during install (~9 GB after cleanup).
+- Needs ~**27 GB** free disk space while installing (parts + joined zip + extracted game). After deleting the parts and zip, the game uses ~**9 GB**.
 
 ---
 
@@ -91,10 +91,11 @@ Type `dir` to see the exact file names if it says a file can't be found.
 | Inventory items | Drag with left mouse · right-click for Use / Discard |
 | End screen | Y = Retry · N = Quit |
 
-The game is designed controller-first; other keyboard binds can be viewed and changed in the **Pause menu → controls**.
+The game is designed controller-first. Controller buttons can be remapped in **Pause menu → CONTROLS** (LB/RB switch tabs).
 
 ---
 
 ## Known issues / feedback
 
 This is an early playtest build. If something breaks, note **what you were doing** and grab a photo/screenshot — Shipping builds don't write log files.
+
